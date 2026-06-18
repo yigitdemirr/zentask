@@ -4,7 +4,7 @@ A focused task manager for Android & iOS built with **React Native (Expo)**.
 Add, edit, prioritize, and schedule tasks; everything syncs to the cloud and
 keeps working offline. Built for the *Mobile Programming Languages* lab.
 
-> **Author:** Yiğit Demir
+> **Author:** Yiğit Demir 56442
 > **Stack:** React Native · Expo · TypeScript · Expo Router · Zustand · Supabase
 
 ---
