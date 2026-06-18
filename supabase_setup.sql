@@ -1,8 +1,4 @@
--- ZenTask — Supabase database setup
--- Run this in your Supabase project: SQL Editor -> New query -> paste -> Run.
--- It creates the tasks table and Row Level Security (RLS) so each user can
--- only read and write their own rows (this is the "authorization" half of
--- extended criterion B).
+
 
 -- 1. Table -----------------------------------------------------------------
 create table if not exists public.tasks (
