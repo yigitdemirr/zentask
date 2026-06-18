@@ -25,13 +25,12 @@ keeps working offline. Built for the *Mobile Programming Languages* lab.
 
 ## 📸 Screenshots
 
-> Replace these with your own captures before submitting. Take 3–4 screenshots
-> of the key screens (Login, Tasks list, Add task, Holidays) and, ideally, one
-> short GIF of the main flow. Put them in `assets/screenshots/`.
 
-| Login | Tasks | Add task | Holidays |
-|-------|-------|----------|----------|
-| _add image_ | _add image_ | _add image_ | _add image_ |
+
+| Tasks | Add task | Holidays |
+|-------|----------|----------|
+ | <img width="603" height="1311" alt="IMG_8236" src="https://github.com/user-attachments/assets/85c8aba8-cbe4-40f2-8ed2-f0fce3f68734" /> | <img width="603" height="1311" alt="IMG_8235" src="https://github.com/user-attachments/assets/b1900f2d-a837-41b4-89fb-d17f5aab1cdb" /> | <img width="603" height="1311" alt="IMG_8237" src="https://github.com/user-attachments/assets/0972c87f-de18-4be2-8a6e-f5988a39275b" />
+ |
 
 ---
 
@@ -151,12 +150,6 @@ zentask/
 
 ---
 
-## ✅ Criteria coverage
-
-Base criteria 1–15 and all four extended criteria (A–D) are implemented.
-See `CRITERIA.md` for a line-by-line map of where each one lives in the code.
-
----
 
 ## 📄 License
 
