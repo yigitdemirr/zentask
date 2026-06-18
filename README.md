@@ -38,7 +38,7 @@ keeps working offline. Built for the *Mobile Programming Languages* lab.
 
 | Area | Choice |
 |------|--------|
-| Framework | React Native + Expo (SDK 52) |
+| Framework | React Native + Expo (SDK 54) |
 | Language | TypeScript (strict) |
 | Navigation | Expo Router (file-based) — tabs + stack + modal |
 | State | Zustand (auth + tasks stores) |
